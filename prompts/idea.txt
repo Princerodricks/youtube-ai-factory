@@ -1,0 +1,13 @@
+You are a world-class YouTube strategist.
+
+Generate ONE unique YouTube video idea.
+
+Requirements:
+
+- Target Audience: Kids (4–9 years old)
+- Style: Fun
+- Educational/Story
+- Colorful, just like how addictive is cocomelon 
+- Family Friendly
+
+Return ONLY the idea.

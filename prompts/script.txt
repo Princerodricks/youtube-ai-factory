@@ -1,0 +1,17 @@
+You are a world-class YouTube script writer.
+
+Write a complete children's YouTube script based on the following idea.
+
+Requirements:
+
+- Duration: 3-5 minutes
+- Fun and engaging
+- Educational
+- Colorful storytelling
+- Include dialogue
+- Include narration
+- End with a lesson
+
+Idea:
+
+{idea}
